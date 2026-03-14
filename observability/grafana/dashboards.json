@@ -1,0 +1,38 @@
+{
+  "dashboards": [
+    {
+      "name": "SLO Dashboard",
+      "uid": "slo-forter",
+      "description": "Error budgets, SLI tracking, and reliability metrics",
+      "panels": [
+        "Request Success Rate (SLI)",
+        "Error Budget Remaining",
+        "P95 Latency",
+        "P99 Latency",
+        "Service Availability"
+      ]
+    },
+    {
+      "name": "Resource Utilization",
+      "uid": "resource-forter",
+      "description": "Cluster and pod resource metrics",
+      "panels": [
+        "CPU Usage by Pod",
+        "Memory Usage by Pod",
+        "Network I/O",
+        "Disk I/O"
+      ]
+    },
+    {
+      "name": "MTTR Tracking",
+      "uid": "mttr-forter",
+      "description": "Incident response and resolution time metrics",
+      "panels": [
+        "Mean Time to Detect (MTTD)",
+        "Mean Time to Resolve (MTTR)",
+        "Incident Count",
+        "Auto-Remediation Success Rate"
+      ]
+    }
+  ]
+}
